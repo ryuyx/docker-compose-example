@@ -1,0 +1,145 @@
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+.app-container {
+  width: 100%;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.app-container h1 {
+  font-size: 2.5rem;
+  margin-bottom: 2rem;
+  color: #646cff;
+}
+
+.card {
+  padding: 2rem;
+  background: #1a1a1a;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+}
+
+.card h2 {
+  margin-top: 0;
+  color: #fff;
+}
+
+.endpoint {
+  font-family: monospace;
+  background: #2a2a2a;
+  padding: 0.5rem 1rem;
+  border-radius: 4px;
+  margin: 1rem 0;
+  color: #61dafb;
+}
+
+.test-button {
+  background: #646cff;
+  color: white;
+  border: none;
+  padding: 0.8rem 2rem;
+  font-size: 1rem;
+  font-weight: 600;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  margin: 1rem 0;
+}
+
+.test-button:hover:not(:disabled) {
+  background: #535bf2;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(100, 108, 255, 0.4);
+}
+
+.test-button:disabled {
+  background: #4a4a4a;
+  cursor: not-allowed;
+  opacity: 0.6;
+}
+
+.error-box {
+  background: #ff4444;
+  color: white;
+  padding: 1rem;
+  border-radius: 8px;
+  margin-top: 1rem;
+  text-align: left;
+}
+
+.error-box h3 {
+  margin-top: 0;
+  font-size: 1.1rem;
+}
+
+.error-box p {
+  margin-bottom: 0;
+}
+
+.response-box {
+  background: #22c55e;
+  color: white;
+  padding: 1.5rem;
+  border-radius: 8px;
+  margin-top: 1rem;
+  text-align: left;
+}
+
+.response-box h3 {
+  margin-top: 0;
+  font-size: 1.2rem;
+}
+
+.response-content {
+  background: rgba(0, 0, 0, 0.2);
+  padding: 1rem;
+  border-radius: 4px;
+  margin: 1rem 0;
+}
+
+.response-item {
+  padding: 0.5rem 0;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.response-item:last-child {
+  border-bottom: none;
+}
+
+.response-item strong {
+  display: inline-block;
+  min-width: 80px;
+  margin-right: 1rem;
+}
+
+.json-details {
+  margin-top: 1rem;
+  cursor: pointer;
+}
+
+.json-details summary {
+  padding: 0.5rem;
+  background: rgba(0, 0, 0, 0.2);
+  border-radius: 4px;
+  cursor: pointer;
+  user-select: none;
+}
+
+.json-details summary:hover {
+  background: rgba(0, 0, 0, 0.3);
+}
+
+.json-details pre {
+  background: rgba(0, 0, 0, 0.3);
+  padding: 1rem;
+  border-radius: 4px;
+  overflow-x: auto;
+  text-align: left;
+  margin: 0.5rem 0 0 0;
+  font-size: 0.9rem;
+}
